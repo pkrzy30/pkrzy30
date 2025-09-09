@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Patrick Krzykowski
 
-<!--
-**pkrzy30/pkrzy30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior at University of Minnesota Twin Cities**  
+Aspiring Data Scientist | IT Enthusiast | Baseball Analytics Fan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚾️ About Me
+
+- 🎓 Currently a senior, pursuing further knowledge in IT and data science.
+- 📊 Passionate about Major League Baseball, especially the analytics side—where data meets the game!
+- 🧑‍💻 Eager to grow my skills and contribute to innovative projects.
+
+---
+
+## 🔍 Interests
+
+- Data analytics in sports (especially MLB)
+- IT, programming, and tech innovation
+- Exploring new ways to combine my love for baseball and data science
